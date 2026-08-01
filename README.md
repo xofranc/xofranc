@@ -10,14 +10,6 @@
 
 ### 🚀 What I'm building
 
-**[Knowledge Engine](https://github.com/)**
-A tool that turns any code repository into a structured, living knowledge base — not just a doc generator.
-- Pipeline: `Repo → Graphify → graph.json → Knowledge Objects (JSON) → LLM enrichment → Renderers`
-- Renders to Obsidian, Markdown, Mermaid, and HTML
-- Provider-agnostic LLM layer (OpenAI, Claude, Gemini, OpenRouter, local models via OpenCode)
-- Incremental processing: only re-analyzes code that actually changed (hash-based caching)
-- Designed as a reusable, pip-installable library, independent of any single project
-
 **[ConversationalBI](https://github.com/xofranc/conversationalBI)**
 My thesis project — a Conversational Business Intelligence platform for Latin American SMEs.
 - Text-to-SQL pipeline so non-technical users can query business data in natural language
@@ -62,5 +54,5 @@ well-architected pipeline (caching, provider abstraction, structured outputs, in
 ### 📫 Let's connect
 
 <!-- Add your preferred contact links here, e.g.: -->
-<!-- [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](your-link) -->
+ [![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/santiago-vasquez-franco-90aa6528b/?locale=es) 
 <!-- [![Email](https://img.shields.io/badge/Email-D14836?style=flat&logo=gmail&logoColor=white)](mailto:your-email) -->
