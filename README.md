@@ -78,21 +78,6 @@ I don't just call LLM APIs — I design systems around them.
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat&logo=docker&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat&logo=github-actions&logoColor=white)
 
-**Agent & Productivity**
-![OpenCode](https://img.shields.io/badge/OpenCode-000000?style=flat&logo=openai&logoColor=white)
-![Knowledge Graphs](https://img.shields.io/badge/Knowledge%20Engine-4B0082?style=flat)
-
----
-
-## 📊 GitHub Stats
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=xofranc&show_icons=true&theme=default&hide_rank=true" alt="GitHub Stats" />
-  <br/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=xofranc&layout=compact&theme=default&hide=html,css,scss" alt="Top Languages" />
-</p>
-
----
 
 ## 📍 Currently
 
